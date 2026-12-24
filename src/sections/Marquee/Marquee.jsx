@@ -1,23 +1,11 @@
 import "./Marquee.css"
+import Ticker from "../../components/Ticker/Ticker"
 import { mensajesMarquee } from "../../data/mensajesMarquee"
 
 const Marquee = () => {
   return (
-    <section className="marquee">
-      <div className="marquee__pista">
-        {Array(8)
-          .fill(null)
-          .map((_, indice) => (
-            <span className="marquee__grupo" key={indice}>
-              {mensajesMarquee.map((mensaje) => (
-                <span className="marquee__mensaje" key={mensaje}>
-                  {mensaje}
-                  <span className="marquee__rombo">◆</span>
-                </span>
-              ))}
-            </span>
-          ))}
-      </div>
+    <section className="marquee" aria-label="Avisos de la tienda">
+      <Ticker mensajes={mensajesMarquee} />
     </section>
   )
 }

@@ -1,4 +1,3 @@
-import { LuArrowRight } from "react-icons/lu"
 import "./Craftsmanship.css"
 import Container from "../../components/Container/Container"
 import SectionHeading from "../../components/SectionHeading/SectionHeading"
@@ -12,13 +11,11 @@ const Craftsmanship = () => {
       <Container>
         <div className="craftsmanship__grid">
           <div className="craftsmanship__columna-imagen">
-            <div className="craftsmanship__imagen-contenedor">
-              <img
-                src={artesano}
-                alt="Artesano tallando a mano una pieza de joyería"
-                className="craftsmanship__imagen"
-              />
-            </div>
+            <img
+              src={artesano}
+              alt="Artesano tallando a mano una pieza de joyería"
+              className="craftsmanship__imagen"
+            />
             <div className="craftsmanship__insignia">
               <span className="craftsmanship__insignia-numero">
                 {historia.insignia}
@@ -32,9 +29,7 @@ const Craftsmanship = () => {
           </div>
           <div className="craftsmanship__columna-texto">
             <SectionHeading eyebrow="Nuestra historia">
-              Hecho con intención,
-              <br />
-              <em>usado con sentido</em>
+              Hecho a mano, con intención
             </SectionHeading>
             <p className="craftsmanship__parrafo">{historia.parrafo1}</p>
             <p className="craftsmanship__parrafo">{historia.parrafo2}</p>
@@ -53,10 +48,6 @@ const Craftsmanship = () => {
                 </div>
               ))}
             </div>
-            <a href="#" className="craftsmanship__enlace">
-              Nuestro manifiesto
-              <LuArrowRight size={12} className="craftsmanship__enlace-icono" />
-            </a>
           </div>
         </div>
       </Container>

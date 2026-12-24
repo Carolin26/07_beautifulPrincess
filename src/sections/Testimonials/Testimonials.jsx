@@ -19,7 +19,7 @@ const Testimonials = () => {
     <section className="testimonios">
       <div className="testimonios__contenedor">
         <SectionHeading eyebrow="Testimonios" align="center">
-          <em>Palabras de quienes nos llevan</em>
+          Lo que dicen de nosotros
         </SectionHeading>
 
         <div className="testimonios__lista">
@@ -40,7 +40,7 @@ const Testimonials = () => {
                   .map((_, i) => (
                     <LuStar
                       key={i}
-                      size={11}
+                      size={18}
                       fill="var(--color-primary)"
                       color="var(--color-primary)"
                     />

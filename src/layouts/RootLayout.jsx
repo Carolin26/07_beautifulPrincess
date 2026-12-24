@@ -2,7 +2,6 @@ import { useEffect } from "react"
 import { Outlet, useLocation } from "react-router-dom"
 import Navigation from "../sections/Navigation/Navigation"
 import Footer from "../sections/Footer/Footer"
-import "./RootLayout.css"
 
 const RootLayout = () => {
   const { pathname, hash, key } = useLocation()
@@ -21,13 +20,7 @@ const RootLayout = () => {
   return (
     <>
       <Navigation />
-      <main
-        className={
-          pathname === "/"
-            ? "layout__contenido"
-            : "layout__contenido layout__contenido--interior"
-        }
-      >
+      <main>
         <Outlet />
       </main>
       <Footer />

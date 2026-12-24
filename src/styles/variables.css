@@ -1,23 +1,41 @@
 :root {
   /* ── Colores ── */
-  --color-bg: #faf7f2;
-  --color-bg-alt: #efe7d6;
-  --color-text: #1c1a16;
-  --color-text-muted: #7a6e5f;
-  --color-primary: #b8976a;
-  --color-accent: #c9a96e;
-  --color-error: #994a3d;
-  --color-light: #faf7f2;
-  --color-border: rgba(184, 151, 106, 0.25);
-  --color-primary-muted: rgba(184, 151, 106, 0.35);
-  --color-bg-translucido: rgba(250, 247, 242, 0.96);
-  --color-blanco-suave: rgba(255, 255, 255, 0.92);
-  --color-sobre-foto: rgba(250, 247, 242, 0.92);
-  --color-blanco-tenue: rgba(255, 255, 255, 0.5);
+  --color-tinta: #0f3d3e;
+  --color-aqua: #cdeceb;
+  --color-aqua-splash: #85ced1;
+  --color-dorado: #f5df8c;
+  --color-crema: #fff8ee;
+  --color-blanco: #ffffff;
+
+  --color-bg: var(--color-crema);
+  --color-bg-alt: var(--color-aqua);
+  --color-text: var(--color-tinta);
+  --color-text-muted: #3a5f60;
+  --color-primary: var(--color-tinta);
+  --color-accent: var(--color-dorado);
+  --color-error: #a3352a;
+  --color-light: var(--color-crema);
+  --color-border: rgba(15, 61, 62, 0.25);
+  --color-primary-muted: rgba(15, 61, 62, 0.5);
 
   /* ── Tipografías ── */
-  --font-display: "Playfair Display", Georgia, serif;
-  --font-body: "Jost", system-ui, sans-serif;
+  --font-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Space Mono", ui-monospace, Menlo, monospace;
+
+  /* ── Formas de las fotos ── */
+  --forma-arco: 50% 50% 0 0 / 42% 42% 0 0;
+  --forma-cojin: 38% / 30%;
+  --forma-pastilla: 300px;
+  --forma-gema: polygon(
+    26% 0,
+    74% 0,
+    100% 21%,
+    100% 79%,
+    74% 100%,
+    26% 100%,
+    0 79%,
+    0 21%
+  );
 
   /* ── Espaciados ── */
   --space-xs: 8px;
@@ -25,21 +43,22 @@
   --space-md: 24px;
   --space-lg: 40px;
   --space-xl: 64px;
-  --space-2xl: 144px;
+  --space-2xl: 112px;
 
   /* ── Layout ── */
-  --container-max: 1135px;
-  --container-pad: 56px;
+  --container-max: 1440px;
+  --container-pad: 32px;
+  --alto-navegacion: 72px;
 
   /* ── Otros ── */
-  --transition: 300ms ease;
-  --transition-media: 500ms ease;
+  --transition: 250ms ease;
   --transition-lenta: 700ms ease;
-  --transition-fundido: 1000ms ease;
 }
 
 @media (max-width: 767px) {
   :root {
-    --container-pad: 24px;
+    --container-pad: 20px;
+    --space-2xl: 72px;
+    --alto-navegacion: 64px;
   }
 }

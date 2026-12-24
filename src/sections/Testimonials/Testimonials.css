@@ -1,17 +1,13 @@
 .testimonios {
   background-color: var(--color-bg-alt);
-  padding: 112px 0;
+  padding: var(--space-2xl) 0;
 }
 
 .testimonios__contenedor {
-  max-width: 768px;
+  max-width: 960px;
   margin: 0 auto;
   padding: 0 var(--container-pad);
   text-align: center;
-}
-
-.testimonios__contenedor .encabezado__titulo {
-  font-size: 40px;
 }
 
 .testimonios__lista {
@@ -34,24 +30,20 @@
 }
 
 .testimonios__cita {
-  font-family: var(--font-display);
-  font-style: italic;
-  font-size: 24px;
+  font-size: clamp(1.125rem, 2vw, 1.625rem);
   line-height: 1.6;
   color: var(--color-text);
   margin-top: var(--space-md);
 }
 
 .testimonios__nombre {
-  font-family: var(--font-body);
-  font-size: 14px;
-  letter-spacing: 0.1em;
+  font-size: 1rem;
   color: var(--color-text);
   margin-top: var(--space-md);
 }
 
 .testimonios__rol {
-  font-size: 12px;
+  font-size: 0.9375rem;
   color: var(--color-text-muted);
   margin-top: 4px;
 }
@@ -66,7 +58,7 @@
 
 .testimonios__punto {
   width: 12px;
-  height: 1px;
+  height: 3px;
   background-color: var(--color-primary-muted);
   border: none;
   padding: 0;
@@ -93,11 +85,7 @@
 }
 
 @media (max-width: 767px) {
-  .testimonios__cita {
-    font-size: 18px;
-  }
-
   .testimonios__lista {
-    min-height: 280px;
+    min-height: 340px;
   }
 }

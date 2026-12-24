@@ -1,0 +1,20 @@
+.cinta {
+  overflow: hidden;
+}
+
+.cinta__pista {
+  display: flex;
+  width: max-content;
+  white-space: nowrap;
+  animation: cinta-deslizar var(--cinta-duracion, 60s) linear infinite;
+}
+
+.cinta__mensaje {
+  padding-right: 2em;
+}
+
+@keyframes cinta-deslizar {
+  to {
+    transform: translateX(-50%);
+  }
+}

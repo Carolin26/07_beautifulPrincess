@@ -5,21 +5,21 @@
 **[Ver el sitio en vivo →](https://joyeria-eight.vercel.app/)**
 
 Landing de joyería artesanal hecha con React + Vite. La home tiene las
-secciones de hero, colecciones, pieza destacada, artesanía, testimonios y
+secciones de portada, piezas favoritas, colecciones, artesanía, testimonios y
 newsletter, y la tienda vive en sus propias rutas. Proyecto del curso de
 Cibertec.
 
 ## Tecnologías
 
-| Tecnología   | Para qué                                                                |
-| ------------ | ----------------------------------------------------------------------- |
-| React 19     | La UI se arma con componentes reutilizables (Button, Tag, Container...) |
-| Vite         | Servidor de desarrollo y build, con recarga instantánea al guardar      |
-| React Router | Rutas de la tienda (carrito, checkout, detalle) sin recargar la página  |
-| CSS puro     | Variables nativas en `variables.css`, sin Tailwind ni preprocesador     |
-| react-icons  | Set de iconos SVG ya hechos, en vez de dibujar cada uno a mano          |
-| Stripe       | Pasarela de pago del checkout, en modo prueba                           |
-| Nodemailer   | Envía el correo de confirmación desde una función serverless            |
+| Tecnología   | Para qué                                                                   |
+| ------------ | -------------------------------------------------------------------------- |
+| React 19     | La UI se arma con componentes reutilizables (Button, Ticker, Container...) |
+| Vite         | Servidor de desarrollo y build, con recarga instantánea al guardar         |
+| React Router | Rutas de la tienda (carrito, checkout, detalle) sin recargar la página     |
+| CSS puro     | Variables nativas en `variables.css`, sin Tailwind ni preprocesador        |
+| react-icons  | Set de iconos SVG ya hechos, en vez de dibujar cada uno a mano             |
+| Stripe       | Pasarela de pago del checkout, en modo prueba                              |
+| Nodemailer   | Envía el correo de confirmación desde una función serverless               |
 
 ## Requisitos
 
@@ -203,9 +203,9 @@ src/
   App.jsx               declara las rutas
   layouts/RootLayout    navegación y footer comunes a todas las páginas
   pages/                una página por ruta (Home, Cart, Checkout...)
-  components/           componentes reutilizables (Button, Tag, Container...)
+  components/           componentes reutilizables (Button, Ticker, Container...)
   sections/             cada sección de la landing
-  data/                 los datos de cada sección (slides, colecciones...)
+  data/                 los datos de cada sección (portada, colecciones...)
   assets/images/        las imágenes locales
   styles/               reset.css, variables.css, global.css
 ```
@@ -246,23 +246,23 @@ No hardcodear colores ni tamaños: si falta un valor, se agrega ahí primero.
 
 ### Colores
 
-| Muestra                                                  | Variable             | Valor                       | Uso                           |
-| -------------------------------------------------------- | -------------------- | --------------------------- | ----------------------------- |
-| ![#faf7f2](https://placehold.co/15x15/faf7f2/faf7f2.png) | `--color-bg`         | `#faf7f2`                   | Fondo general, marfil         |
-| ![#efe7d6](https://placehold.co/15x15/efe7d6/efe7d6.png) | `--color-bg-alt`     | `#efe7d6`                   | Fondo de secciones alternas   |
-| ![#1c1a16](https://placehold.co/15x15/1c1a16/1c1a16.png) | `--color-text`       | `#1c1a16`                   | Texto principal, casi negro   |
-| ![#7a6e5f](https://placehold.co/15x15/7a6e5f/7a6e5f.png) | `--color-text-muted` | `#7a6e5f`                   | Texto secundario, gris cálido |
-| ![#b8976a](https://placehold.co/15x15/b8976a/b8976a.png) | `--color-primary`    | `#b8976a`                   | Oro principal                 |
-| ![#c9a96e](https://placehold.co/15x15/c9a96e/c9a96e.png) | `--color-accent`     | `#c9a96e`                   | Oro claro, para detalles      |
-| ![#faf7f2](https://placehold.co/15x15/faf7f2/faf7f2.png) | `--color-light`      | `#faf7f2`                   | Texto sobre fondo oscuro      |
-| ![#b8976a](https://placehold.co/15x15/b8976a/b8976a.png) | `--color-border`     | `rgba(184, 151, 106, 0.25)` | Bordes sutiles                |
+| Muestra                                                  | Variable              | Valor     | Uso                                          |
+| -------------------------------------------------------- | --------------------- | --------- | -------------------------------------------- |
+| ![#0f3d3e](https://placehold.co/15x15/0f3d3e/0f3d3e.png) | `--color-tinta`       | `#0f3d3e` | Texto, botones y líneas                      |
+| ![#cdeceb](https://placehold.co/15x15/cdeceb/cdeceb.png) | `--color-aqua`        | `#cdeceb` | Portada, tienda y secciones alternas         |
+| ![#85ced1](https://placehold.co/15x15/85ced1/85ced1.png) | `--color-aqua-splash` | `#85ced1` | Aqua Splash, el tono de las fotos de campaña |
+| ![#f5df8c](https://placehold.co/15x15/f5df8c/f5df8c.png) | `--color-dorado`      | `#f5df8c` | Favoritas, footer y detalles                 |
+| ![#fff8ee](https://placehold.co/15x15/fff8ee/fff8ee.png) | `--color-crema`       | `#fff8ee` | Fondo general                                |
+
+Los componentes usan los nombres por función (`--color-bg`, `--color-text`,
+`--color-accent`...), que apuntan a estos cinco colores.
 
 ### Tipografías
 
-| Variable         | Fuente           | Uso                        |
-| ---------------- | ---------------- | -------------------------- |
-| `--font-display` | Playfair Display | Títulos (`h1`, `h2`, `h3`) |
-| `--font-body`    | Jost             | Todo el resto del texto    |
+| Variable         | Fuente     | Uso                        |
+| ---------------- | ---------- | -------------------------- |
+| `--font-display` | Archivo    | Títulos (`h1`, `h2`, `h3`) |
+| `--font-body`    | Space Mono | Todo el resto del texto    |
 
 ### Espaciados
 
@@ -273,26 +273,26 @@ No hardcodear colores ni tamaños: si falta un valor, se agrega ahí primero.
 | `--space-md`  | `24px`  | Espaciado medio            |
 | `--space-lg`  | `40px`  | Espaciado grande           |
 | `--space-xl`  | `64px`  | Espaciado extra            |
-| `--space-2xl` | `144px` | Separación entre secciones |
+| `--space-2xl` | `112px` | Separación entre secciones |
 
 ### Layout y otros
 
-| Variable          | Valor        | Uso                                                 |
-| ----------------- | ------------ | --------------------------------------------------- |
-| `--container-max` | `1135px`     | Ancho total (1023 de contenido + 2 × 56 de padding) |
-| `--container-pad` | `56px`       | Padding lateral                                     |
-| `--transition`    | `300ms ease` | Transición base de la interfaz                      |
+| Variable          | Valor        | Uso                                        |
+| ----------------- | ------------ | ------------------------------------------ |
+| `--container-max` | `1440px`     | Ancho máximo del contenido, con su padding |
+| `--container-pad` | `32px`       | Padding lateral                            |
+| `--transition`    | `250ms ease` | Transición base de la interfaz             |
 
 ## Componentes
 
-| Componente         | Props                                                                        | Dónde se usa                                                                                    |
-| ------------------ | ---------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
-| `<Button>`         | `variant` (`primary` \| `light`), `onClick`, `type`, `disabled`, `className` | Hero, FeaturedPiece, Newsletter, Cart, Checkout, CheckoutCancelled, NotFound, OrderConfirmation |
-| `<Container>`      | `className`                                                                  | Casi todas las secciones y páginas — centra el contenido a 1023px                               |
-| `<SectionHeading>` | `eyebrow`, `align` (`left` \| `center`)                                      | Collections, Craftsmanship, Newsletter, Testimonials                                            |
-| `<Tag>`            | solo `children`                                                              | CollectionCard                                                                                  |
-| `<CollectionCard>` | `imagen`, `titulo`, `piezas`, `etiqueta`, `enlace`                           | Collections                                                                                     |
-| `<ProductCard>`    | `imagen`, `nombre`, `material`, `precio`, `onAgregar`                        | CollectionDetail                                                                                |
+| Componente         | Props                                                                                     | Dónde se usa                                                                                                                 |
+| ------------------ | ----------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| `<Button>`         | `variant` (`primary` \| `outline`), `destino`, `onClick`, `type`, `disabled`, `className` | Hero, Intro, Favorites, Collections, ProductCard, Newsletter, Cart, Checkout, CheckoutCancelled, NotFound, OrderConfirmation |
+| `<Container>`      | `className`                                                                               | Casi todas las secciones y páginas — centra el contenido                                                                     |
+| `<SectionHeading>` | `eyebrow`, `align` (`left` \| `center`)                                                   | Collections, Craftsmanship, Newsletter, Testimonials                                                                         |
+| `<Ticker>`         | `mensajes`, `className`                                                                   | Favorites, Marquee                                                                                                           |
+| `<CollectionCard>` | `imagen`, `titulo`, `piezas`, `forma`, `enlace`                                           | Collections                                                                                                                  |
+| `<ProductCard>`    | `imagen`, `nombre`, `material`, `precio`, `onAgregar`                                     | CollectionDetail                                                                                                             |
 
 ## Créditos
 
@@ -300,7 +300,9 @@ No hardcodear colores ni tamaños: si falta un valor, se agrega ahí primero.
   gratuito. Detalle por foto y autor en
   [`src/assets/images/CREDITOS.md`](src/assets/images/CREDITOS.md).
 - **Iconos:** [react-icons](https://react-icons.github.io/react-icons/).
-- **Diseño:** wireframe de Figma del curso ("Jewelry HiFi Wireframe").
+- **Diseño:** wireframe de Figma del curso ("Jewelry HiFi Wireframe"); el estilo
+  visual se inspira en la plantilla Galena de Squarespace, con código, textos y
+  fotos de este proyecto.
 
 ## Cómo contribuir
 
