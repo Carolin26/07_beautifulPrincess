@@ -1,16 +1,9 @@
 import "./Collections.css"
-import { LuArrowRight } from "react-icons/lu"
 import Container from "../../components/Container/Container"
 import SectionHeading from "../../components/SectionHeading/SectionHeading"
 import CollectionCard from "../../components/CollectionCard/CollectionCard"
+import Button from "../../components/Button/Button"
 import { colecciones } from "../../data/colecciones"
-
-const desplazamientos = [
-  "",
-  "collections__item--desplazado-grande",
-  "",
-  "collections__item--desplazado-pequeno",
-]
 
 const Collections = () => {
   return (
@@ -18,26 +11,20 @@ const Collections = () => {
       <Container>
         <div className="collections__encabezado">
           <SectionHeading eyebrow="Nuestras colecciones">
-            Hechas para
-            <br />
-            <em>cada ocasión</em>
+            Para cada ocasión
           </SectionHeading>
-          <a href="#" className="collections__enlace">
-            Ver todo
-            <LuArrowRight size={12} className="collections__enlace-icono" />
-          </a>
+          <Button destino="/collections">Ver todo</Button>
         </div>
         <div className="collections__grilla">
-          {colecciones.map((coleccion, indice) => (
-            <div
+          {colecciones.map((coleccion) => (
+            <CollectionCard
               key={coleccion.id}
-              className={`collections__item ${desplazamientos[indice]}`}
-            >
-              <CollectionCard
-                {...coleccion}
-                enlace={`/collections/${coleccion.id}`}
-              />
-            </div>
+              imagen={coleccion.imagen}
+              titulo={coleccion.titulo}
+              piezas={coleccion.piezas}
+              forma={coleccion.forma}
+              enlace={`/collections/${coleccion.id}`}
+            />
           ))}
         </div>
       </Container>

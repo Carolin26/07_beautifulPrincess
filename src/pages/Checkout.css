@@ -6,7 +6,8 @@
 .pago__banner {
   display: flex;
   align-items: center;
-  gap: 12px;
+  flex-wrap: wrap;
+  gap: 4px 12px;
   min-height: 52px;
   padding: 8px 20px;
   background: var(--color-bg-alt);
@@ -17,33 +18,27 @@
 .pago__banner-modo {
   flex-shrink: 0;
   color: var(--color-primary);
-  font-family: var(--font-body);
-  font-size: 10px;
-  font-weight: 500;
-  line-height: 15px;
-  letter-spacing: 1.8px;
-  text-transform: uppercase;
+  font-size: 15px;
+  line-height: 20px;
 }
 
 .pago__banner-texto {
   color: var(--color-text);
-  font-family: var(--font-body);
-  font-size: 12px;
-  line-height: 16px;
-  letter-spacing: 0.3px;
+  font-size: 15px;
+  line-height: 22px;
 }
 
 .pago__titulo {
   color: var(--color-text);
   font-family: var(--font-display);
-  font-size: 48px;
-  line-height: 1.2;
+  font-size: clamp(2.25rem, 5vw, 4rem);
+  line-height: 1;
   margin-bottom: var(--space-lg);
 }
 
 .pago__contenido {
   display: grid;
-  grid-template-columns: 623px 360px;
+  grid-template-columns: minmax(0, 1fr) 380px;
   gap: var(--space-lg);
   align-items: start;
 }
@@ -56,11 +51,8 @@
 
 .pago__eyebrow {
   color: var(--color-primary);
-  font-family: var(--font-body);
-  font-size: 10px;
-  line-height: 15px;
-  letter-spacing: 3px;
-  text-transform: uppercase;
+  font-size: 15px;
+  line-height: 20px;
 }
 
 .campo {
@@ -71,11 +63,8 @@
 
 .campo__etiqueta {
   color: var(--color-text-muted);
-  font-family: var(--font-body);
-  font-size: 10px;
-  line-height: 15px;
-  letter-spacing: 1.8px;
-  text-transform: uppercase;
+  font-size: 15px;
+  line-height: 20px;
 }
 
 .campo__input {
@@ -84,9 +73,8 @@
   border: 1px solid var(--color-primary);
   border-radius: 0;
   color: var(--color-text);
-  font-family: var(--font-body);
-  font-size: 14px;
-  line-height: 20px;
+  font-size: 16px;
+  line-height: 24px;
 }
 
 .campo__input:focus {
@@ -102,10 +90,8 @@
 
 .campo__error {
   color: var(--color-error);
-  font-family: var(--font-body);
-  font-size: 12px;
-  line-height: 16px;
-  letter-spacing: 0.3px;
+  font-size: 15px;
+  line-height: 22px;
 }
 
 .pago__formulario .pago__enviar {
@@ -126,10 +112,8 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  font-family: var(--font-body);
-  font-size: 12px;
-  line-height: 16px;
-  letter-spacing: 0.3px;
+  font-size: 15px;
+  line-height: 22px;
 }
 
 .pago__fila-etiqueta {
@@ -152,6 +136,8 @@
 .pago__total {
   color: var(--color-text);
   font-family: var(--font-display);
+  font-stretch: 110%;
+  font-weight: 800;
   font-size: 24px;
   line-height: 32px;
 }

@@ -1,33 +1,36 @@
+.producto {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
 .producto__imagen {
-  display: block;
   width: 100%;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 1;
   object-fit: cover;
 }
 
 .producto__nombre {
-  font-family: var(--font-display);
-  font-size: 20px;
   color: var(--color-text);
-  margin-top: var(--space-sm);
+  font-size: 1.375rem;
+  line-height: 1.15;
+  margin-top: var(--space-md);
 }
 
 .producto__material {
-  font-family: var(--font-body);
-  font-size: 12px;
   color: var(--color-text-muted);
-  letter-spacing: 0.3px;
-  margin-top: 4px;
+  font-size: 0.875rem;
+  margin-top: var(--space-xs);
 }
 
 .producto__precio {
-  font-family: var(--font-display);
-  font-size: 24px;
-  color: var(--color-accent);
+  color: var(--color-text);
+  font-size: 1rem;
   margin-top: 4px;
 }
 
 .producto__accion {
-  display: grid;
-  margin-top: var(--space-sm);
+  margin-top: auto;
+  padding-top: var(--space-sm);
 }

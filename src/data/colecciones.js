@@ -20,7 +20,7 @@ export const colecciones = [
       "Piedras engastadas a mano en oro 18k reciclado. Cada anillo se termina en nuestro taller de Lima y tarda cuatro semanas.",
     piezas: contarPiezas(1),
     imagen: anillos,
-    etiqueta: "Más vendido",
+    forma: "arco",
   },
   {
     id: 2,
@@ -30,7 +30,7 @@ export const colecciones = [
       "Cadenas y dijes cerrados eslabón por eslabón, tallados de piedras únicas comerciadas en esta costa desde hace generaciones.",
     piezas: contarPiezas(2),
     imagen: collares,
-    etiqueta: "Nuevo",
+    forma: "gema",
   },
   {
     id: 3,
@@ -40,7 +40,7 @@ export const colecciones = [
       "Filigrana tejida hilo por hilo en la tradición de Catacaos, tan livianos que olvidas que los llevas.",
     piezas: contarPiezas(3),
     imagen: aretes,
-    etiqueta: "Edición limitada",
+    forma: "cojin",
   },
   {
     id: 4,
@@ -50,6 +50,6 @@ export const colecciones = [
       "Brazaletes y aros martillados a mano hasta que la superficie guarda la luz de los Andes.",
     piezas: contarPiezas(4),
     imagen: pulseras,
-    etiqueta: "Clásico",
+    forma: "ovalo",
   },
 ]

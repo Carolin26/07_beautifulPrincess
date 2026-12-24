@@ -18,6 +18,7 @@ const App = () => {
     <Routes>
       <Route element={<RootLayout />}>
         <Route path="/" element={<Home />} />
+        <Route path="/collections" element={<CollectionDetail />} />
         <Route
           path="/collections/:coleccionId"
           element={<CollectionDetail />}

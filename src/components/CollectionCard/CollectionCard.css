@@ -1,11 +1,28 @@
 .tarjeta {
-  cursor: pointer;
+  color: var(--color-text);
+  display: block;
+  text-align: center;
 }
 
 .tarjeta__imagen-contenedor {
-  position: relative;
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 4 / 5;
   overflow: hidden;
+}
+
+.tarjeta__imagen-contenedor--arco {
+  border-radius: var(--forma-arco);
+}
+
+.tarjeta__imagen-contenedor--gema {
+  clip-path: var(--forma-gema);
+}
+
+.tarjeta__imagen-contenedor--cojin {
+  border-radius: var(--forma-cojin);
+}
+
+.tarjeta__imagen-contenedor--ovalo {
+  border-radius: 50%;
 }
 
 .tarjeta__imagen {
@@ -19,40 +36,24 @@
   transform: scale(1.05);
 }
 
-.tarjeta__etiqueta {
-  position: absolute;
-  top: 16px;
-  left: 16px;
-}
-
-.tarjeta__accion {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  padding: 16px;
-  transform: translateY(100%);
-  transition: transform var(--transition-media);
-}
-
-.tarjeta:hover .tarjeta__accion {
-  transform: translateY(0);
-}
-
-.tarjeta__enlace {
-  display: inline-block;
-}
-
 .tarjeta__titulo {
-  font-family: var(--font-display);
-  font-size: 20px;
-  color: var(--color-text);
-  margin-top: var(--space-sm);
+  font-size: clamp(1.25rem, 2vw, 1.75rem);
+  line-height: 1.1;
+  margin-top: var(--space-md);
+}
+
+.tarjeta:hover .tarjeta__titulo {
+  text-decoration: underline wavy 1px;
+  text-underline-offset: 0.3em;
 }
 
 .tarjeta__piezas {
-  font-family: var(--font-body);
-  font-size: 12px;
-  color: var(--color-text-muted);
-  margin-top: 4px;
+  font-size: 1rem;
+  margin-top: var(--space-xs);
+}
+
+@media (max-width: 767px) {
+  .tarjeta__piezas {
+    font-size: 0.875rem;
+  }
 }

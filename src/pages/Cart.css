@@ -6,14 +6,14 @@
 .carrito__titulo {
   color: var(--color-text);
   font-family: var(--font-display);
-  font-size: 48px;
-  line-height: 1.2;
+  font-size: clamp(2.25rem, 5vw, 4rem);
+  line-height: 1;
   margin-bottom: var(--space-lg);
 }
 
 .carrito__contenido {
   display: grid;
-  grid-template-columns: 623px 360px;
+  grid-template-columns: minmax(0, 1fr) 380px;
   gap: var(--space-lg);
   align-items: start;
 }
@@ -54,10 +54,8 @@
 
 .linea__material {
   color: var(--color-text-muted);
-  font-family: var(--font-body);
-  font-size: 12px;
-  line-height: 16px;
-  letter-spacing: 0.3px;
+  font-size: 15px;
+  line-height: 22px;
 }
 
 .linea__quitar {
@@ -67,11 +65,8 @@
   padding: 0;
   cursor: pointer;
   color: var(--color-text-muted);
-  font-family: var(--font-body);
-  font-size: 10px;
-  line-height: 15px;
-  letter-spacing: 1.8px;
-  text-transform: uppercase;
+  font-size: 15px;
+  line-height: 20px;
   transition: color var(--transition);
 }
 
@@ -98,8 +93,7 @@
   border: 1px solid var(--color-primary-muted);
   border-radius: 0;
   color: var(--color-text);
-  font-family: var(--font-body);
-  font-size: 12px;
+  font-size: 15px;
 }
 
 .linea__paso {
@@ -118,10 +112,12 @@
 }
 
 .linea__total {
-  width: 80px;
+  min-width: 110px;
   flex-shrink: 0;
   color: var(--color-text);
   font-family: var(--font-display);
+  font-stretch: 110%;
+  font-weight: 800;
   font-size: 20px;
   line-height: 28px;
   text-align: right;
@@ -137,21 +133,16 @@
 
 .resumen__titulo {
   color: var(--color-primary);
-  font-family: var(--font-body);
-  font-size: 10px;
-  line-height: 15px;
-  letter-spacing: 3px;
-  text-transform: uppercase;
+  font-size: 15px;
+  line-height: 20px;
 }
 
 .resumen__fila {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  font-family: var(--font-body);
-  font-size: 12px;
-  line-height: 16px;
-  letter-spacing: 0.3px;
+  font-size: 15px;
+  line-height: 22px;
 }
 
 .resumen__etiqueta {
@@ -174,6 +165,8 @@
 .resumen__total {
   color: var(--color-text);
   font-family: var(--font-display);
+  font-stretch: 110%;
+  font-weight: 800;
   font-size: 24px;
   line-height: 32px;
 }
@@ -192,14 +185,13 @@
 .carrito__vacio-titulo {
   color: var(--color-text);
   font-family: var(--font-display);
-  font-size: 48px;
-  line-height: 1.2;
+  font-size: clamp(2.25rem, 5vw, 4rem);
+  line-height: 1;
 }
 
 .carrito__vacio-texto {
   color: var(--color-text-muted);
-  font-family: var(--font-body);
-  font-size: 14px;
+  font-size: 16px;
   line-height: 23px;
 }
 

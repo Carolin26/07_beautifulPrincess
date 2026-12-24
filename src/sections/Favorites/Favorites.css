@@ -1,0 +1,93 @@
+.favoritas {
+  background: var(--color-dorado);
+  padding: var(--space-2xl) 0;
+}
+
+.favoritas__grilla {
+  align-items: center;
+  display: grid;
+  gap: var(--space-xl) 10%;
+  grid-template-columns: 1fr 1fr;
+  margin: 0 auto;
+  max-width: 1160px;
+}
+
+.favoritas__marco {
+  position: relative;
+}
+
+.favoritas__imagen {
+  object-fit: cover;
+  width: 100%;
+}
+
+.favoritas__imagen--horizontal {
+  aspect-ratio: 7 / 5;
+}
+
+.favoritas__imagen--vertical {
+  aspect-ratio: 4 / 5;
+}
+
+.favoritas__cinta {
+  --cinta-duracion: 40s;
+
+  background: var(--color-crema);
+  border-radius: var(--forma-pastilla);
+  left: -20px;
+  max-width: 62%;
+  padding: 6px 0;
+  position: absolute;
+  top: 32px;
+}
+
+.favoritas__nombre {
+  font-family: var(--font-body);
+  font-size: clamp(1.125rem, 1.7vw, 1.5rem);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.6;
+  margin-top: var(--space-md);
+  text-transform: none;
+}
+
+.favoritas__enlace {
+  text-decoration: underline wavy 1px;
+  text-underline-offset: 0.35em;
+}
+
+.favoritas__enlace:hover {
+  text-decoration-thickness: 2px;
+}
+
+.favoritas__compra {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  justify-content: space-between;
+  margin-top: var(--space-sm);
+}
+
+.favoritas__precio {
+  font-size: 1.125rem;
+}
+
+@media (max-width: 767px) {
+  .favoritas__grilla {
+    gap: var(--space-xl);
+    grid-template-columns: 1fr;
+  }
+
+  .favoritas__pieza:nth-child(even) {
+    padding-left: 14%;
+  }
+
+  .favoritas__pieza:nth-child(odd) {
+    padding-right: 14%;
+  }
+
+  .favoritas__cinta {
+    left: -8px;
+  }
+}

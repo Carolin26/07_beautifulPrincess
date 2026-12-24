@@ -1,6 +1,7 @@
+import { Link } from "react-router-dom"
 import "./Footer.css"
-import { FaInstagram, FaFacebookF } from "react-icons/fa"
 import Container from "../../components/Container/Container"
+import { contacto } from "../../data/contacto"
 import { enlacesFooter } from "../../data/enlacesFooter"
 import { enlacesLegales } from "../../data/enlacesLegales"
 
@@ -15,24 +16,24 @@ const Footer = () => {
               Joyería hecha a mano para quienes valoran la intención por encima
               del exceso. Hecha en el Perú desde 2016.
             </p>
-            <div className="footer__redes">
-              <a href="#" aria-label="Instagram" className="footer__red">
-                <FaInstagram size={15} />
-              </a>
-              <a href="#" aria-label="Facebook" className="footer__red">
-                <FaFacebookF size={15} />
-              </a>
-            </div>
+            <a
+              href={contacto.enlaceWhatsapp}
+              target="_blank"
+              rel="noreferrer"
+              className="footer__enlace footer__whatsapp"
+            >
+              WhatsApp {contacto.whatsapp}
+            </a>
           </div>
           {enlacesFooter.map((columna) => (
             <div className="footer__columna" key={columna.titulo}>
-              <h3 className="footer__columna-titulo">{columna.titulo}</h3>
+              <h2 className="footer__columna-titulo">{columna.titulo}</h2>
               <ul className="footer__enlaces">
                 {columna.enlaces.map((enlace) => (
-                  <li key={enlace}>
-                    <a href="#" className="footer__enlace">
-                      {enlace}
-                    </a>
+                  <li key={enlace.texto}>
+                    <Link to={enlace.destino} className="footer__enlace">
+                      {enlace.texto}
+                    </Link>
                   </li>
                 ))}
               </ul>

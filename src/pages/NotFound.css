@@ -13,8 +13,7 @@
 
 .no-encontrado__texto {
   color: var(--color-text-muted);
-  font-family: var(--font-body);
-  font-size: 14px;
+  font-size: 16px;
   margin-top: var(--space-md);
   margin-bottom: var(--space-lg);
 }

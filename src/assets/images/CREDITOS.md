@@ -42,3 +42,9 @@ Descargadas en el issue #53, recortadas a 600×750 (4:5):
 | `producto-22-colca-chain-bracelet.jpg`     | Matti Johnson               | https://unsplash.com/photos/a-person-wearing-a-gold-bracelet-MzY2irui-98                                 |
 | `producto-23-qero-beaded-bracelet.jpg`     | Luisana Galicia             | https://unsplash.com/photos/gold-and-red-beaded-bracelet-rGz2Z6tVaeg                                     |
 | `producto-24-ayni-link-bracelet.jpg`       | Alexey Demidov              | https://unsplash.com/photos/blue-and-silver-beaded-bracelet-cHcaTsM-Isg                                  |
+
+## Fotos en Aqua Splash
+
+Versiones de tres fotos de producto con el fondo cambiado a aqua:
+`aqua-aros-killa.jpg` (de `producto-13`), `aqua-aretes-nazca.jpg` (de
+`producto-16`) y `aqua-aretes-catacaos.jpg` (de `producto-15`).

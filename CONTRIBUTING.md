@@ -6,7 +6,7 @@ Guía de cómo trabajamos en el proyecto. Léela antes de tu primer PR.
 
 - React 19 + Vite, plantilla `react`. Los archivos son `.jsx`.
 - CSS puro con variables nativas.
-- Sin librería de componentes: `<Button>`, `<Tag>`, `<Container>`, etc. se
+- Sin librería de componentes: `<Button>`, `<Ticker>`, `<Container>`, etc. se
   escriben a mano.
 - Única dependencia extra para UI: `react-icons` (pack `lu`, los mismos
   iconos de Lucide).
@@ -96,11 +96,12 @@ Mal (sin prefijo, no se sabe de qué componente es):
 - Cada componente tiene su propio `.css`, importado desde su `.jsx`.
 - **Cero colores hardcodeados.** Todo sale de `src/styles/variables.css`. Si un
   valor no existe, se agrega ahí primero.
-- `border-radius: 0` en todo el sitio: nada tiene esquinas redondeadas.
+- Las formas redondeadas (botones pastilla, fotos en arco, cojín, óvalo o gema)
+  salen de las variables `--forma-*`. Lo demás va con esquinas rectas.
 
 ## Datos
 
-Los datos de cada sección van en `src/data/` (por ejemplo `slidesHero.js`,
+Los datos de cada sección van en `src/data/` (por ejemplo `portada.js`,
 `colecciones.js`), no incrustados en el JSX.
 
 ## Responsive
